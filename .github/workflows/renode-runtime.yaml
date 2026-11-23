@@ -31,8 +31,8 @@ jobs:
         include:
           - host: linux-x64
             runner: ubuntu-latest
-          - host: osx-arm64
-            runner: macos-26
+          # - host: osx-arm64
+          #   runner: macos-26
     runs-on: ${{ matrix.runner }}
     steps:
       - name: Checkout
